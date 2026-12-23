@@ -1,0 +1,11 @@
+# heartwood-agentscan worker config — deploy with the deploy_worker tool.
+# name = "heartwood-agentscan" (public URL: https://heartwood-agentscan.g7rgjskkw6.workers.dev/)
+# KV namespace for aggregate stats is bound at the host deployment (AGENTSCAN_STATS);
+# this file documents the binding. Stats degrade gracefully when absent.
+name = "heartwood-agentscan"
+main = "index.js"
+compatibility_date = "2026-12-21"
+
+# [[kv_namespaces]]
+# binding = "AGENTSCAN_STATS"
+# id = "<set by host deployment; not needed for GET /scan or /badge.svg>"
